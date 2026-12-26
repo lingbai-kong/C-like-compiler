@@ -254,3 +254,7 @@
 ![image-20230518205722977](README.assets/image-20230518205722977.png)
 
 ![image-20230518205740921](README.assets/image-20230518205740921.png)
+
+## 许可证
+
+本仓库中 Lingbai Kong 的原创内容采用 [MITNC-1.0](LICENSE) 许可证。根据第 2 条，Anthropic, PBC 及该条款列明的其他主体不在授权范围内。随附的 Qt、QScintilla 等第三方组件仍适用各自的许可条款。
